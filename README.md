@@ -37,7 +37,10 @@ Port of **Age of Empires - Gold Edition** (Rise of Rome) to the PlayStation Vita
 - MIDI background music and game sound (internal synthesizer, optional SF2
   bank in `ux0:data/AOERO/sound/`). The repo includes `soundfont.sf2`;
   copy it to `ux0:data/AOERO/sound/soundfont.sf2` for richer music.
-- Indeo 3 intro/logo AVIs decoded by the port.
+- Intro and logo AVI movies are stubbed out by default to keep load times
+  short. The game's AVI files use an old Indeo format that the port cannot
+  read, so playing them would need converting them to another format.
+  `D2_AVI_PLAY=1` turns the real player back on for converted files.
 - Saves in `ux0:data/AOERO/save/`. 
 - Pre-game **RasterKid cracktro** with built-in arpeggio music. X or START
   ends it at once; the last page ends by itself.
@@ -71,7 +74,7 @@ ux0:data/AOERO/
   SYSTEM/FONTS/      game fonts
   sound/             xmusic<N>.mid (expansion), music<N>.mid (base),
                      soundfont.sf2 (optional, copy it from the repo root)
-  avi/               logo/intro AVI files
+  avi/               logo/intro AVI files (stubbed by default; see Settings)
   env.txt            your settings (optional)
   controls.txt       button map (created on first boot from the reference copy)
   registry.txt       game registry values (created by the port)
@@ -142,6 +145,7 @@ Comments go on their own line. The commented file shipped in this repo
 |---|---|
 | `D2_CRACKTRO=0` | Skip the cracktro. Default `1`. |
 | `D2_CRACKTRO_MUSIC=0` | Mute the cracktro music. Default `1`. |
+| `D2_AVI_PLAY=1` | Play the AVI intros instead of stubbing them out. Use only with AVI files converted to a format the port can read. Default `0`. |
 | `D2_RUNEXE=off` | Turn off the default `EMPIRESX.EXE` override. |
 | `D2_MODE640=1` | Offer only 640×480 to the game, so panel and text look bigger. Default `0` (640×480 and 800×600). |
 | `D2_ASPECT=etire` | Stretch the picture to the whole 960×544 panel. Remove the line for 4:3 with side bands. |

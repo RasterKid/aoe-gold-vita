@@ -8,7 +8,7 @@
 ![Platform](https://img.shields.io/badge/platform-PS%20Vita-8c52ff)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 
-[Port summary](docs/project_summary.md) · [Controls reference](controls.reference.txt) · [Settings](env.txt) · [Third-party](THIRD_PARTY.md) · [Building](docs/project_summary.md) · [Support on Ko-fi](https://ko-fi.com/rasterkid)
+[Port summary](docs/project_summary.md) · [Controls reference](controls.reference.txt) · [Settings](env.txt) · [Third-party](THIRD_PARTY.md) · [Building](docs/project_summary.md) · [Support on Ko-fi](https://ko-fi.com/rasterkid) · [Substack](https://rasterkid.substack.com/)
 
 </div>
 
@@ -130,7 +130,8 @@ sens=24           # pointer speed
 ## The cracktro
 
 A short full-screen intro by RasterKid plays before the game boots. It shows
-the URL `RasterKid.substack.com` and plays an 8-bar arpeggio loop.
+the URL [`RasterKid.substack.com`](https://rasterkid.substack.com/) and plays an 8-bar
+arpeggio loop.
 
 - **X or START** ends the intro at once.
 - The last page ends by itself.

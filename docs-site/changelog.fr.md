@@ -5,6 +5,29 @@ et commits de documentation seule sont omis, sauf quand une release ne
 contient que ça. Historique complet des commits :
 [vue comparative GitHub](https://github.com/Franckrst/D2Vita/commits/main).
 
+## v1.0.0 — 2026-12-20
+
+Première version publique du portage d'Age of Empires - Gold Edition sur PS Vita.
+
+- **Age of Empires - Gold Edition sur PS Vita** : lance le `EMPIRESX.EXE` de
+  Rise of Rome depuis `ux0:data/AOERO/`. Jeu solo. Aucun fichier du jeu n'est
+  dans le VPK ; utilisez votre propre copie du jeu.
+- **Cracktro RasterKid** avant le jeu, avec sa musique arpège intégrée. X ou
+  START termine l'intro tout de suite ; la dernière page se termine seule.
+  `D2_CRACKTRO=0` saute l'intro, `D2_CRACKTRO_MUSIC=0` coupe la musique.
+- **Nouvelle LiveArea** à partir de la boîte Gold Edition, nom de l'application
+  `Age of Empires - Gold Edition`.
+- **Corrections** : plus de notes MIDI bloquées, les notifications de lecture
+  MCI sont livrées, une sauvegarde écrase le bon emplacement, plus de
+  plantage au démarrage d'une campagne.
+- **Réglages** dans `env.txt` : `D2_MODE640=1` garde le 640×480 pour un texte
+  plus grand, `D2_ASPECT=etire` remplit l'écran 960×544, `D2_PRESENTPACED=1`
+  réduit le scintillement.
+- La racine des données est `ux0:data/AOERO/` ; les anciens fichiers et
+  sauvegardes de `ux0:data/AOE/` ne sont pas touchés.
+
+Validation : jouable sur une vraie PS Vita (build `1.0.0`).
+
 ## v0.2.3 — 2026-10-31
 
 Version stable des bêtas 0.2.2 et 0.2.3 (détails dans leurs entrées

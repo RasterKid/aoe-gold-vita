@@ -35,8 +35,10 @@ Port of **Age of Empires - Gold Edition** (Rise of Rome) to the PlayStation Vita
 ## Features
 
 - MIDI background music and game sound (internal synthesizer, optional SF2
-  bank in `ux0:data/AOERO/sound/`). The repo includes `soundfont.sf2`;
-  copy it to `ux0:data/AOERO/sound/soundfont.sf2` for richer music.
+  bank in `ux0:data/AOERO/sound/`). The E-mu 8MBGSFX soundfont was used: rename
+  it to `soundfont.sf2` and put it in the `sound/` folder
+  (`ux0:data/AOERO/sound/soundfont.sf2`) for richer music. The bank is not in
+  this repository.
 - Intro and logo AVI movies are stubbed out by default to keep load times
   short. The game's AVI files use an old Indeo format that the port cannot
   read, so playing them would need converting them to another format.
@@ -73,7 +75,7 @@ ux0:data/AOERO/
                      BLKEDGE.DAT, TILEEDGE.DAT
   SYSTEM/FONTS/      game fonts
   sound/             xmusic<N>.mid (expansion), music<N>.mid (base),
-                     soundfont.sf2 (optional, copy it from the repo root)
+                     soundfont.sf2 (optional; E-mu 8MBGSFX bank renamed, not in repo)
   avi/               logo/intro AVI files (stubbed by default; see Settings)
   env.txt            your settings (optional)
   controls.txt       button map (created on first boot from the reference copy)

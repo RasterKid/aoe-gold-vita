@@ -36,7 +36,6 @@ Port of **Age of Empires - Gold Edition** (Rise of Rome) to the PlayStation Vita
 
 - MIDI background music and game sound (internal synthesizer, optional SF2
   bank in `ux0:data/AOERO/sound/`).
-- Indeo 3 intro/logo AVIs decoded by the port.
 - Saves in `ux0:data/AOERO/save/`. 
 - Pre-game **RasterKid cracktro** with built-in arpeggio music. X or START
   ends it at once; the last page ends by itself.
@@ -208,11 +207,9 @@ tree holds the Age of Empires–specific runtime (`tools/rt_boot.cpp`,
 |---|---|
 | [`docs/project_summary.md`](docs/project_summary.md) | Data layout, Rise of Rome changes, verification status |
 | [`ARCHITECTURE.md`](ARCHITECTURE.md) | Repo layout and the boundary with `third_party/winx86` |
-| [`ROADMAP.md`](ROADMAP.md) | What works and what is open |
 | [`controls.reference.txt`](controls.reference.txt) | Every `controls.txt` key, with comments |
 | [`env.txt`](env.txt) | Every `env.txt` tag the port reads, with comments |
 | [`THIRD_PARTY.md`](THIRD_PARTY.md) | Third-party components and their licenses |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Workflow and validation levels |
 | [`CLAUDE.md`](CLAUDE.md) / [`AGENTS.md`](AGENTS.md) | Non-negotiable rules for contributors and AI agents |
 | [D2Vita docs site](https://franckrst.github.io/D2Vita/) | Upstream D2Vita documentation (written for Diablo II; the runtime is shared) |
 

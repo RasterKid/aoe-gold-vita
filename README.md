@@ -218,6 +218,10 @@ tree holds the Age of Empires–specific runtime (`tools/rt_boot.cpp`,
 | [`CLAUDE.md`](CLAUDE.md) / [`AGENTS.md`](AGENTS.md) | Non-negotiable rules for contributors and AI agents |
 | [D2Vita docs site](https://franckrst.github.io/D2Vita/) | Upstream D2Vita documentation (written for Diablo II; the runtime is shared) |
 
+## Support
+
+You can support me by buying me a coffee on [Ko-fi](https://ko-fi.com/rasterkid).
+
 ## License
 
 Code in this tree is GPL-3.0 (see [LICENSE](LICENSE)). Third-party

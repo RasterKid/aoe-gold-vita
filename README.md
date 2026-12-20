@@ -8,7 +8,7 @@
 ![Platform](https://img.shields.io/badge/platform-PS%20Vita-8c52ff)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 
-[Port summary](docs/project_summary.md) · [Controls reference](controls.reference.txt) · [Settings](env.txt) · [Third-party](THIRD_PARTY.md) · [Building](docs/project_summary.md)
+[Port summary](docs/project_summary.md) · [Controls reference](controls.reference.txt) · [Settings](env.txt) · [Third-party](THIRD_PARTY.md) · [Building](docs/project_summary.md) · [Support on Ko-fi](https://ko-fi.com/rasterkid)
 
 </div>
 
